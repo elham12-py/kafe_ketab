@@ -42,3 +42,31 @@ body[data-page="admin"] #admin-panel.panel{background:transparent;border:0;box-s
 body[data-page="admin"] #admin-area .auth-layout{max-width:760px;box-shadow:0 22px 65px #87377e18}
 @media(max-width:980px){.admin-shell{grid-template-columns:190px minmax(0,1fr);gap:14px}.admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}.admin-quick-grid{grid-template-columns:1fr}}
 @media(max-width:700px){.admin-shell{grid-template-columns:1fr}.admin-sidebar{position:static;min-height:0;padding:13px;border-radius:18px}.admin-brand{padding-bottom:12px}.admin-side-label,.admin-side-bottom{display:none}.admin-menu{display:flex;overflow:auto;padding-top:12px}.admin-menu button{min-width:max-content;width:auto;padding:9px 12px}.admin-menu button i{display:none}.admin-topbar h2{font-size:1.08rem}.admin-welcome{padding:18px}.admin-welcome-art{width:65px;height:65px;font-size:2rem}.admin-stats{gap:9px}.admin-stat{padding:12px}.admin-stat b{font-size:1.45rem}.admin-section-heading{align-items:flex-start;flex-direction:column}.admin-primary{width:100%}}
+
+
+/* Dedicated card-to-card checkout */
+.checkout-main{max-width:1320px;margin:0 auto;padding:38px 24px 70px}
+.checkout-intro{margin:0 0 25px}.checkout-intro h1{font-size:1.75rem;color:var(--ink);margin:7px 0}.checkout-intro p{color:var(--muted);margin:0}
+.checkout-steps{display:flex;align-items:center;justify-content:center;gap:14px;margin:20px auto 28px;color:#7a67ba;font-weight:800;font-size:.82rem;flex-wrap:wrap}
+.checkout-steps span{padding:10px 15px;border-radius:12px;background:#eeeaff}.checkout-steps span.active{background:#e8e2ff;color:#604ac4}.checkout-steps i{width:32px;height:1px;background:#d8d0ef}
+.checkout-layout{display:grid;grid-template-columns:minmax(0,1.08fr) minmax(330px,.92fr);gap:22px;align-items:start;direction:rtl}
+.checkout-form-card,.checkout-card-info,.checkout-order-summary{background:#fff;border:1px solid #e8e8f1;border-radius:22px;padding:24px;box-shadow:0 12px 35px #3930780b}
+.checkout-card-heading{font-size:1.05rem;font-weight:900;color:#202b48;margin-bottom:18px;padding-bottom:14px;border-bottom:1px solid #ececf3}
+.checkout-card-heading small{display:block;color:#9294a6;font-size:.75rem;font-weight:500;margin-top:3px}
+.checkout-form-card .field{display:block;margin:15px 0;color:#25304b;font-size:.86rem;font-weight:800}
+.checkout-form-card .field input,.checkout-form-card .field textarea{display:block;width:100%;margin-top:8px;border:1px solid #dedfe9;background:#fcfdff;border-radius:14px;padding:14px 16px;font:inherit;font-weight:500;color:#29344e;box-sizing:border-box}
+.checkout-form-card .field input{height:54px}.checkout-form-card .field textarea{resize:vertical;min-height:90px}
+.checkout-form-card .field input:focus,.checkout-form-card .field textarea:focus,.coupon-box input:focus{outline:3px solid #7660dc20;border-color:#7560d7}
+.checkout-side{display:grid;gap:18px}.checkout-card-info h3,.checkout-order-summary h3{margin:0 0 17px;color:#202b48;font-size:1.05rem}
+.bank-card{border-radius:20px;padding:24px 22px;background:linear-gradient(125deg,#172e51,#344d83 60%,#6350c4);color:#fff;box-shadow:0 15px 30px #283e752c}
+.bank-card small,.bank-card b{display:block}.bank-card small{color:#d8e1ff;font-size:.77rem}.bank-card strong{display:block;direction:ltr;text-align:left;letter-spacing:1.2px;font-size:clamp(1.05rem,2.4vw,1.55rem);margin:17px 0}
+.bank-card button{border:1px solid #ffffff50;background:#ffffff18;color:#fff;border-radius:10px;padding:9px 14px;font:inherit;font-size:.78rem;font-weight:800;cursor:pointer;margin-bottom:15px}
+.bank-card b{font-size:.85rem;margin-bottom:10px}.bank-card small:last-child{margin-top:8px}
+.checkout-items{display:grid;gap:12px;padding-bottom:14px;border-bottom:1px solid #ececf3}.checkout-item,.checkout-total-line,.checkout-total-final{display:flex;justify-content:space-between;align-items:center;gap:12px}.checkout-item{font-size:.83rem;color:#37415b}.checkout-item small{color:#888ca1}.checkout-item b{white-space:nowrap}.checkout-total-line{padding-top:13px;color:#7e8499;font-size:.82rem}.checkout-total-line b{color:#47516b}.checkout-total-final{margin-top:15px;padding-top:16px;border-top:1px solid #ececf3;color:#6652c8;font-weight:900}.checkout-total-final b{font-size:1.25rem}
+.coupon-box{margin-top:19px;padding:15px;border-radius:15px;background:#f7f5ff}.coupon-box label{display:block;font-weight:900;color:#443b72;font-size:.84rem;margin-bottom:9px}.coupon-box>div{display:flex;gap:8px}.coupon-box input{min-width:0;flex:1;border:1px solid #ded9f4;background:#fff;border-radius:10px;padding:11px;font:inherit}.coupon-box button{border:0;border-radius:10px;background:#6854cb;color:#fff;padding:0 16px;font:inherit;font-weight:800;cursor:pointer}.coupon-box small{display:block;min-height:20px;color:#39845f;margin-top:8px}
+.upload-box{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;min-height:150px;border:1.5px dashed #bdb8d9;border-radius:17px;background:#fbfaff;color:#333d59;cursor:pointer;text-align:center;padding:16px}.upload-box>span{font-size:1.8rem}.upload-box b{font-size:.9rem}.upload-box small{font-size:.75rem;color:#9294a6}.upload-box input{max-width:100%;font:inherit;font-size:.75rem}
+.receipt-file-name{font-size:.75rem;color:#746b99;margin:8px 0 15px;overflow-wrap:anywhere}
+.checkout-submit{width:100%;justify-content:center;margin-top:15px;background:linear-gradient(100deg,#6a4ed1,#247de0);box-shadow:0 9px 20px #4e6bd52b}
+.checkout-safe{text-align:center;color:#8e91a4;font-size:.72rem;margin:12px 0 0}
+.checkout-empty,.checkout-success{max-width:650px;margin:35px auto;padding:40px 25px;text-align:center;background:#fff;border:1px solid #eee5f0;border-radius:22px;box-shadow:0 12px 35px #3930780b}.checkout-success>div{font-size:3rem}.checkout-success h2{color:#684fc6}.checkout-success p{color:#85869a}.checkout-loading{text-align:center;padding:55px;color:#777}
+@media(max-width:850px){.checkout-layout{grid-template-columns:1fr}.checkout-side{order:-1}.checkout-main{padding:25px 14px 50px}.checkout-form-card,.checkout-card-info,.checkout-order-summary{padding:18px}.checkout-intro h1{font-size:1.4rem}}
