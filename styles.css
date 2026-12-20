@@ -70,3 +70,73 @@ body[data-page="admin"] #admin-area .auth-layout{max-width:760px;box-shadow:0 22
 .checkout-safe{text-align:center;color:#8e91a4;font-size:.72rem;margin:12px 0 0}
 .checkout-empty,.checkout-success{max-width:650px;margin:35px auto;padding:40px 25px;text-align:center;background:#fff;border:1px solid #eee5f0;border-radius:22px;box-shadow:0 12px 35px #3930780b}.checkout-success>div{font-size:3rem}.checkout-success h2{color:#684fc6}.checkout-success p{color:#85869a}.checkout-loading{text-align:center;padding:55px;color:#777}
 @media(max-width:850px){.checkout-layout{grid-template-columns:1fr}.checkout-side{order:-1}.checkout-main{padding:25px 14px 50px}.checkout-form-card,.checkout-card-info,.checkout-order-summary{padding:18px}.checkout-intro h1{font-size:1.4rem}}
+
+
+/* Admin responsive refinement — tablet, mobile and narrow screens */
+body[data-page="admin"]{overflow-x:hidden}
+body[data-page="admin"] main{width:100%;box-sizing:border-box}
+body[data-page="admin"] .admin-shell,
+body[data-page="admin"] .admin-workspace,
+body[data-page="admin"] #admin-area{min-width:0;max-width:100%}
+body[data-page="admin"] .admin-table-card{max-width:100%;min-width:0}
+body[data-page="admin"] .admin-table-card .table-wrap,
+body[data-page="admin"] .admin-content .table-wrap{width:100%;overflow-x:auto;overscroll-behavior-x:contain;-webkit-overflow-scrolling:touch}
+body[data-page="admin"] table{min-width:620px}
+body[data-page="admin"] input,body[data-page="admin"] select,body[data-page="admin"] textarea{max-width:100%;box-sizing:border-box}
+@media (max-width:1024px){
+ body[data-page="admin"] main{padding:18px 18px 40px}
+ .admin-shell{grid-template-columns:205px minmax(0,1fr);gap:14px}
+ .admin-sidebar{top:12px;padding:15px 11px}
+ .admin-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .admin-quick-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:760px){
+ body[data-page="admin"] .top{padding:10px 14px;gap:8px;align-items:flex-start}
+ body[data-page="admin"] .top .brand{font-size:.9rem;line-height:1.6}
+ body[data-page="admin"] .top nav{gap:7px;font-size:.75rem}
+ body[data-page="admin"] main{padding:14px 12px 32px}
+ body[data-page="admin"] .page-title{font-size:1.2rem;margin:5px 0 15px}
+ .admin-shell{display:flex;flex-direction:column;gap:13px}
+ .admin-sidebar{position:relative;top:auto;width:100%;box-sizing:border-box;min-height:0;padding:12px;border-radius:17px}
+ .admin-brand{padding:3px 4px 10px}
+ .admin-side-label,.admin-side-bottom{display:none}
+ .admin-menu{display:flex;gap:7px;overflow-x:auto;overflow-y:hidden;padding:10px 1px 3px;scrollbar-width:thin;white-space:nowrap}
+ .admin-menu button{flex:0 0 auto;width:auto;min-width:max-content;padding:9px 11px;font-size:.78rem}
+ .admin-menu button i{display:none}
+ .admin-workspace{width:100%;min-width:0}
+ .admin-topbar{align-items:center;gap:8px;margin:2px 0 12px}
+ .admin-topbar h2{font-size:1rem}
+ .admin-crumb{font-size:.65rem}
+ .admin-top-actions{gap:7px}
+ .admin-view-site{padding:7px 9px;font-size:.7rem}
+ .admin-avatar{width:32px;height:32px}
+ .admin-welcome{padding:15px 16px;border-radius:17px;margin-bottom:14px}
+ .admin-welcome h3{font-size:1.05rem}
+ .admin-welcome p{font-size:.75rem;max-width:34ch}
+ .admin-welcome-art{width:55px;height:55px;border-radius:18px;font-size:1.7rem;flex:0 0 auto}
+ .admin-section-heading{margin:17px 1px 12px;align-items:flex-start;flex-direction:column}
+ .admin-section-heading h3{font-size:1rem}
+ .admin-section-heading p{font-size:.72rem}
+ .admin-stats{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+ .admin-stat{padding:11px;border-radius:14px}
+ .admin-stat b{font-size:1.35rem}
+ .admin-stat small{font-size:.68rem}
+ .admin-stat em{font-size:.62rem}
+ .admin-quick-grid{grid-template-columns:1fr;gap:8px;margin:14px 0}
+ .admin-quick-grid button{padding:12px;border-radius:14px}
+ .admin-table-card{padding:9px;border-radius:14px}
+ .admin-note{padding:12px}
+}
+@media (max-width:420px){
+ body[data-page="admin"] .top{flex-direction:column}
+ body[data-page="admin"] .top nav{width:100%}
+ body[data-page="admin"] main{padding-left:9px;padding-right:9px}
+ .admin-topbar{align-items:flex-start}
+ .admin-top-actions{flex-direction:column-reverse;align-items:flex-end}
+ .admin-welcome-art{display:none}
+ .admin-stats{gap:7px}
+ .admin-stat{padding:9px}
+ .admin-stat-icon{width:30px;height:30px;margin-bottom:5px}
+ .admin-stat b{font-size:1.15rem}
+ .admin-menu button{padding:8px 10px;font-size:.73rem}
+}
