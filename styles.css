@@ -140,3 +140,26 @@ body[data-page="admin"] input,body[data-page="admin"] select,body[data-page="adm
  .admin-stat b{font-size:1.15rem}
  .admin-menu button{padding:8px 10px;font-size:.73rem}
 }
+
+/* Rainbow cafe-book warm and welcoming palette */
+:root{--pink:#e83f72;--purple:#713b50;--plum:#512b3b;--peach:#ff986b;--yellow:#ffc857;--cream:#fff4e5;--ink:#432b2c;--muted:#856665;--line:#f0d7c5;--green:#3c7958}
+body{background:#fff6e9;color:#432b2c}
+body[data-page="admin"]{background:radial-gradient(circle at 8% 5%,#ffe1b9 0,transparent 28%),linear-gradient(145deg,#fff5e7,#ffe7dc 52%,#fff0c9)!important;color:#432b2c!important;font-family:Vazirmatn,Tahoma,sans-serif!important}
+body[data-page="admin"] .admin-sidebar{background:linear-gradient(160deg,#8e3d50 0%,#613447 58%,#43283b 100%);box-shadow:0 16px 38px #7c394024}
+body[data-page="admin"] .admin-menu button.active{background:linear-gradient(110deg,#f05a72,#ed854e);box-shadow:0 8px 18px #f05a7240}
+body[data-page="admin"] .admin-welcome{background:linear-gradient(115deg,#ffd0a8,#ffb7a0 48%,#ffe18b)!important;color:#56333a}
+body[data-page="admin"] .admin-stat,body[data-page="admin"] .admin-table-card{background:#fffdf9;border-color:#f0d5c2;box-shadow:0 9px 26px #8c4a3510}
+body[data-page="admin"] .admin-primary,body[data-page="admin"] .admin-quick-grid button:hover{background:linear-gradient(115deg,#e83f72,#ed874d);color:#fff}
+body[data-page="admin"] .admin-quick-grid button{border-color:#f0d5c2;background:#fffaf2}
+body[data-page="admin"] .admin-note{background:#fff9ed;border-color:#e9a76e}
+body[data-page="admin"] .admin-online i{background:#70b77d}
+.btn{background:linear-gradient(110deg,#e83f72,#ee8750)}
+.product-card,.panel,.info-card{border-color:#efd6c3;box-shadow:0 10px 28px #8e4a3510}
+.checkout-success{background:linear-gradient(145deg,#fff9ed,#ffe1d3)!important;border:1px solid #f1c7a8!important;border-radius:26px;padding:34px!important;box-shadow:0 18px 45px #a84e3518;text-align:center}
+.order-code-box{display:flex;flex-direction:column;align-items:center;gap:8px;max-width:360px;margin:22px auto;padding:18px;border:2px dashed #e88962;border-radius:18px;background:#fffdf8}
+.order-code-box strong{font-size:1.55rem;letter-spacing:1px;color:#8e3d50;direction:ltr}
+.order-code-box button{border:0;border-radius:10px;padding:8px 14px;background:#ffe2c8;color:#653747;font:inherit;cursor:pointer}
+.success-label{display:inline-block;padding:5px 13px;border-radius:30px;background:#dff0dc;color:#356b45;font-weight:800}
+.success-confetti{font-size:1.7rem;margin-bottom:12px}
+.order-status-note{max-width:520px;margin:18px auto;padding:12px;border-radius:13px;background:#fff1cf;color:#76512e;font-weight:700}
+@media(max-width:600px){.checkout-success{padding:22px 14px!important}.order-code-box strong{font-size:1.2rem}}
