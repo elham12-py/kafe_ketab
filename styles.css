@@ -163,3 +163,11 @@ body[data-page="admin"] .admin-online i{background:#70b77d}
 .success-confetti{font-size:1.7rem;margin-bottom:12px}
 .order-status-note{max-width:520px;margin:18px auto;padding:12px;border-radius:13px;background:#fff1cf;color:#76512e;font-weight:700}
 @media(max-width:600px){.checkout-success{padding:22px 14px!important}.order-code-box strong{font-size:1.2rem}}
+
+/* Floating customer support shortcut */
+.rainbow-support{position:fixed;z-index:80;left:20px;bottom:20px;direction:rtl;font-family:Vazirmatn,Tahoma,sans-serif}
+#rainbow-support-toggle{border:0;border-radius:999px;padding:12px 19px;background:linear-gradient(115deg,#8e3d50,#e83f72 65%,#ef8950);color:#fff;font:800 .9rem Vazirmatn,Tahoma,sans-serif;box-shadow:0 10px 28px #8e3d5040;cursor:pointer}
+.rainbow-support-pop{width:min(300px,calc(100vw - 36px));margin-bottom:10px;padding:17px;border-radius:18px;background:#fffaf2;border:1px solid #efcfb8;box-shadow:0 16px 40px #5b303026;color:#4a3031}
+.rainbow-support-pop p{font-size:.86rem;color:#806665;margin:8px 0 12px}
+.rainbow-support-pop a{display:inline-block;color:#d74670;font-weight:800}
+@media(max-width:600px){.rainbow-support{left:12px;bottom:12px}#rainbow-support-toggle{padding:10px 14px;font-size:.8rem}}
