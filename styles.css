@@ -250,3 +250,8 @@ body[data-page="admin"] .admin-table-card table th{background:#fff0df;color:#714
 body[data-page="admin"] .admin-table-card table td{border-color:#f0dfd0}
 body[data-page="admin"] .small-btn{background:#ffe0e8;color:#8e3d50;border:1px solid #f0c4d0}
 body[data-page="admin"] .field input,body[data-page="admin"] .field textarea,body[data-page="admin"] .field select{background:#fffdf9;border-color:#edcfbf;color:#432b2c}
+
+body:not([data-page="admin"]) #rainbow-support-toggle{background:linear-gradient(115deg,#583722,#a85b32 65%,#c8843a);box-shadow:0 10px 28px #56371b35}
+body:not([data-page="admin"]) .rainbow-support-pop{background:#fffaf2;border-color:#e5d2b6;color:#3b281d}
+body:not([data-page="admin"]) .rainbow-support-pop p{color:#72553d}
+body:not([data-page="admin"]) .rainbow-support-pop a{color:#8e5626}
