@@ -471,3 +471,38 @@ body[data-page="admin"] .admin-menu button{min-height:44px}
  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}
 }
 @media(hover:none){.btn:hover,.admin-quick-grid button:hover{transform:none}}
+
+
+/* Final mobile navigation polish + compact support launcher */
+.rainbow-support{right:18px;bottom:18px}
+#rainbow-support-toggle{min-height:42px;padding:7px 13px;gap:7px;font-size:.82rem;box-shadow:0 6px 18px #168ca844}
+.support-bubble-icon{width:27px;height:27px;font-size:1rem}
+@media(max-width:680px){
+ .rainbow-support{right:12px;bottom:12px}
+ #rainbow-support-toggle{min-height:38px;padding:6px 11px;gap:6px;font-size:.74rem}
+ .support-bubble-icon{width:24px;height:24px;font-size:.9rem}
+ body:not([data-page="admin"]) .top{display:flex;flex-direction:column;align-items:stretch;gap:9px;padding:10px 13px}
+ body:not([data-page="admin"]) .top .brand{display:block;text-align:center;font-size:.98rem;line-height:1.5;padding:2px 0 7px;border-bottom:1px solid #ead8bd}
+ body:not([data-page="admin"]) .top nav{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;width:100%;align-items:stretch}
+ body:not([data-page="admin"]) .top nav a,
+ body:not([data-page="admin"]) .top nav .nav-account,
+ body:not([data-page="admin"]) .top nav .nav-cart{display:flex;align-items:center;justify-content:center;min-width:0;min-height:37px;padding:6px 5px;margin:0;border-radius:11px;font-size:.76rem;line-height:1.35;text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+ body:not([data-page="admin"]) .top nav a:not(.nav-account){background:#f2e5d1;color:#62452f}
+ body:not([data-page="admin"]) .top nav a.nav-account{background:#ead7b8;color:#583722}
+ body:not([data-page="admin"]) .top nav .nav-cart{gap:3px;background:linear-gradient(120deg,#583722,#a85b32);font-weight:800}
+ body:not([data-page="admin"]) .top nav .nav-cart span{min-width:18px;height:18px;font-size:.68rem;margin:0}
+}
+@media(max-width:390px){
+ body:not([data-page="admin"]) .top{padding:9px 10px;gap:7px}
+ body:not([data-page="admin"]) .top .brand{font-size:.9rem}
+ body:not([data-page="admin"]) .top nav{gap:6px}
+ body:not([data-page="admin"]) .top nav a,
+ body:not([data-page="admin"]) .top nav .nav-account,
+ body:not([data-page="admin"]) .top nav .nav-cart{font-size:.7rem;min-height:35px;padding:5px 3px}
+ #rainbow-support-toggle{min-height:36px;padding:5px 9px;font-size:.7rem}
+ .support-bubble-icon{width:22px;height:22px}
+}
+@media(min-width:681px){
+ #rainbow-support-toggle{min-height:40px;padding:7px 13px;font-size:.8rem}
+ .support-bubble-icon{width:27px;height:27px}
+}
