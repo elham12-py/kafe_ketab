@@ -171,3 +171,33 @@ body[data-page="admin"] .admin-online i{background:#70b77d}
 .rainbow-support-pop p{font-size:.86rem;color:#806665;margin:8px 0 12px}
 .rainbow-support-pop a{display:inline-block;color:#d74670;font-weight:800}
 @media(max-width:600px){.rainbow-support{left:12px;bottom:12px}#rainbow-support-toggle{padding:10px 14px;font-size:.8rem}}
+
+/* Admin-only palette: rich coffee, cream and caramel */
+body[data-page="admin"]{background:radial-gradient(circle at 8% 5%,#ead2ad 0,transparent 30%),linear-gradient(145deg,#f7edda 0%,#ead9bd 55%,#f3e5cc 100%)!important;color:#38251b!important}
+body[data-page="admin"] .top{background:#fff8eb;border-bottom:1px solid #d8c09d;box-shadow:0 5px 20px #4a2d1910}
+body[data-page="admin"] .brand,body[data-page="admin"] .top nav a{color:#583722}
+body[data-page="admin"] .admin-sidebar{background:linear-gradient(155deg,#65402b 0%,#472b20 58%,#2f1d18 100%);box-shadow:0 16px 38px #43271935}
+body[data-page="admin"] .admin-menu button{color:#f8e9d2}
+body[data-page="admin"] .admin-menu button:hover{background:#ffffff18;color:#fff4df}
+body[data-page="admin"] .admin-menu button.active{background:linear-gradient(110deg,#c17a3c,#e0a653);color:#2e1d15;box-shadow:0 8px 18px #24140e40}
+body[data-page="admin"] .admin-welcome{background:linear-gradient(115deg,#d9ad76,#bd8050 52%,#8d5437)!important;color:#fff8eb!important}
+body[data-page="admin"] .admin-welcome p,body[data-page="admin"] .admin-welcome .admin-eyebrow{color:#fff1dc}
+body[data-page="admin"] .admin-stat,body[data-page="admin"] .admin-table-card{background:#fffaf0;border:1px solid #ddc7a6;box-shadow:0 9px 26px #54351b12;color:#40291c}
+body[data-page="admin"] .admin-stat small,body[data-page="admin"] .admin-stat em,body[data-page="admin"] .admin-table-top span{color:#80634b}
+body[data-page="admin"] .admin-stat b{color:#56351f}
+body[data-page="admin"] .admin-stat-icon{background:#f1dfc2;border-radius:13px}
+body[data-page="admin"] .admin-primary,body[data-page="admin"] .admin-quick-grid button:hover{background:linear-gradient(115deg,#75452c,#b8733d);color:#fff8ec;border-color:#a66b3e}
+body[data-page="admin"] .admin-quick-grid button{background:#fff8eb;border:1px solid #ddc5a1;color:#50321f}
+body[data-page="admin"] .admin-note{background:#f8edda;border:1px solid #d7b98d;color:#543a27}
+body[data-page="admin"] .admin-date-pill{background:#efe0c7;color:#68472d;border:1px solid #dcc29c}
+body[data-page="admin"] .admin-table-card table th{background:#eee0c8;color:#543821}
+body[data-page="admin"] .admin-table-card table td{border-color:#eadbc4}
+body[data-page="admin"] .admin-table-card table tr:hover td{background:#fbf0df}
+body[data-page="admin"] .small-btn{background:#ead7b8;color:#55351f;border:1px solid #d3b48b}
+body[data-page="admin"] .small-btn:hover{background:#d6b17e;color:#38251b}
+body[data-page="admin"] .field input,body[data-page="admin"] .field textarea,body[data-page="admin"] .field select{background:#fffdf7;border-color:#d9c3a2;color:#3f2a1d}
+body[data-page="admin"] .field input:focus,body[data-page="admin"] .field textarea:focus,body[data-page="admin"] .field select:focus{border-color:#a96b3d;box-shadow:0 0 0 3px #c18b5230}
+body[data-page="admin"] .admin-online i{background:#8aa66a}
+body[data-page="admin"] .admin-view-site{background:#f0dfc4;color:#5a3b25}
+body[data-page="admin"] .admin-topbar h2,body[data-page="admin"] .admin-section-heading h3{color:#442c1d}
+body[data-page="admin"] .admin-eyebrow{color:#a46b3c}
