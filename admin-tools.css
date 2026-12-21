@@ -1,0 +1,12 @@
+body[data-page="admin"]{background:radial-gradient(ellipse at top right,#f7e5f2,transparent 42%),#f8f5fa}
+body[data-page="admin"] .admin-sidebar{background:linear-gradient(155deg,#603368,#32183f);box-shadow:0 16px 40px #44244925}
+body[data-page="admin"] .admin-stat,body[data-page="admin"] .admin-table-card,body[data-page="admin"] .admin-quick-grid button{box-shadow:0 8px 24px #55305012;border:1px solid #eadce8}
+body[data-page="admin"] .admin-welcome{box-shadow:inset 0 1px 0 #fff,0 10px 25px #8b54731a}
+.admin-tools{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:0 0 15px}
+.admin-tools input{flex:1;min-width:150px;max-width:380px;background:#fff}
+.admin-tools small{color:#806d7e}.admin-tools button{margin-inline-start:auto}
+body[data-page="admin"] tr[hidden]{display:none}
+body[data-page="admin"] .admin-workspace{min-width:0}
+body[data-page="admin"] .admin-table-card{overflow:hidden}
+body[data-page="admin"] .admin-menu button:focus-visible{outline:2px solid #ffc3e0;outline-offset:2px}
+@media(max-width:700px){body[data-page="admin"] .admin-shell{gap:12px}body[data-page="admin"] .admin-topbar{flex-wrap:wrap}body[data-page="admin"] .admin-table-card{padding:10px}body[data-page="admin"] .admin-menu{scrollbar-width:thin}body[data-page="admin"] .admin-welcome-art{flex-shrink:0}.admin-tools input{max-width:none}.admin-tools button{margin:0}}
