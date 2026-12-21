@@ -1,0 +1,25 @@
+/* Premium storefront layer */
+:root{--cream:#fff9f3;--ink:#382439;--pink:#d82f79;--purple:#77396e;--line:#efdfdf}
+body{background:radial-gradient(ellipse at 10% 0%,#fce6ed,transparent 36%),#fff9f3}
+.top{background:rgba(255,252,249,.94);backdrop-filter:blur(18px);border-bottom:1px solid #eadde4;box-shadow:0 5px 25px #61304d0c;z-index:15}
+.brand{letter-spacing:-.045em;color:#653158}.top nav{align-items:center}.top nav a{transition:color .2s,transform .2s}.top nav a:hover{transform:translateY(-2px)}
+main{max-width:1320px}
+.hero{position:relative;isolation:isolate;min-height:360px;background:radial-gradient(circle at 18% 25%,#fff5ce 0,transparent 35%),linear-gradient(120deg,#f3d9f1,#ffe9d6 55%,#fbd6e7);border:1px solid #fff;box-shadow:0 20px 55px #9b567a20,inset 0 1px 0 #fff;border-radius:34px;padding:clamp(26px,5vw,68px)}
+.hero:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(circle at 90% 90%,#fff9,transparent 30%);pointer-events:none}
+.hero h1{letter-spacing:-.055em;color:#482746}.hero em{background:linear-gradient(100deg,#bd286e,#8d419c);background-clip:text;-webkit-text-fill-color:transparent}
+.pill{display:inline-block;background:#ffffffa6;border:1px solid #fff;padding:5px 15px;border-radius:30px;font-size:.8rem}
+.hero-art{position:relative;min-height:260px;transform:none;isolation:isolate;perspective:900px}
+.art-orbit{position:absolute;width:245px;height:245px;border-radius:50%;background:linear-gradient(145deg,#fff9e9,#f6b8d4);box-shadow:inset 0 2px 12px #fff9,0 18px 45px #ad638933;z-index:-1}
+.book-stack{position:relative;width:210px;height:190px;transform:rotate(-8deg);filter:drop-shadow(0 18px 13px #693e613b)}
+.art-book{position:absolute;width:170px;height:43px;border-radius:8px 13px 13px 8px;border:3px solid #a35b79;box-shadow:inset 0 4px 0 #ffffff60,0 4px 0 #773b5b;left:18px;background:repeating-linear-gradient(0deg,#fff2d9 0 3px,#e7cdb7 4px 5px);border-left-width:13px}
+.book-one{bottom:14px;background-color:#eac2c7;border-color:#bd477c;transform:rotate(3deg)}.book-two{bottom:59px;left:32px;border-color:#9763ac;transform:rotate(-5deg)}.book-three{bottom:104px;left:12px;border-color:#df9760;transform:rotate(2deg)}
+.art-coffee{position:absolute;top:0;left:70px;font-size:4.7rem;filter:drop-shadow(0 7px 4px #6c36544d);line-height:1.2}.art-spark,.art-star{position:absolute;color:#bc6c38;font-size:2rem}.art-spark{top:12%;right:15%}.art-star{bottom:12%;left:12%;color:#a44c94}
+.btn,.nav-cart{background:linear-gradient(135deg,#e94a89,#a63485);box-shadow:0 8px 0 #96316a25,0 12px 24px #b54b7930;transition:transform .2s,box-shadow .2s}.btn:hover,.nav-cart:hover{transform:translateY(-3px);box-shadow:0 12px 24px #a83c7740}
+.product-card,.panel,.info-card{background:linear-gradient(150deg,#fff,#fffaf8);border:1px solid #f0dfe5;box-shadow:0 9px 25px #80507112;border-radius:23px}
+.product-card{transition:transform .22s,box-shadow .22s;min-width:0}.product-card:hover{transform:translateY(-5px);box-shadow:0 17px 32px #80507124}
+.product-cover{box-shadow:inset 0 1px 6px #9e65821c;border-radius:17px}.banner{background:linear-gradient(120deg,#743e79,#ce4783 65%,#e7808d);box-shadow:0 14px 35px #98476c26}
+:focus-visible{outline:3px solid #a5489a;outline-offset:3px}
+@media(max-width:900px){.top{gap:10px;flex-wrap:wrap}.top nav{gap:10px}.hero{gap:12px}}
+@media(max-width:720px){.top{position:relative;align-items:stretch;padding:12px 14px}.top nav{display:flex;flex-wrap:wrap;gap:7px;align-items:center}.top nav a{padding:5px 8px}.brand{font-size:1.05rem}.hero{min-height:0;border-radius:23px;padding:22px}.hero h1{font-size:clamp(1.8rem,7vw,2.7rem)}.hero-art{min-height:190px;order:2}.art-orbit{width:165px;height:165px}.book-stack{transform:scale(.72) rotate(-8deg)}.products{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.product-card{padding:10px}.product-cover{height:145px}.product-bottom{flex-wrap:wrap}.section{margin-top:30px}.section-head h2{font-size:1.4rem}}
+@media(max-width:360px){.products{grid-template-columns:1fr}.product-cover{height:180px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
