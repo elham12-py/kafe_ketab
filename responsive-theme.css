@@ -220,3 +220,19 @@ body[data-page="home"] .banner .btn:hover{background:#fff8eb;color:#492415;}
 :root[data-theme=dark] body[data-page="home"] .banner h2{color:#fff0d9;}
 :root[data-theme=dark] body[data-page="home"] .banner .btn{background:#f6d5a5;color:#4b2717;}
 @media(max-width:600px){body[data-page="home"] .banner{border-radius:18px;}}
+
+/* Match the admin command welcome palette on the home invitation only. */
+body[data-page="home"] .banner{background:linear-gradient(115deg,#ffd0a8,#ffb7a0 48%,#ffe18b)!important;color:#56333a;border-color:#e9aa86}
+body[data-page="home"] .banner h2{color:#56333a}
+body[data-page="home"] .banner .btn{background:#fff3dc;color:#633b32;border-color:#e8ad83}
+:root[data-theme=dark] body[data-page="home"] .banner{background:linear-gradient(115deg,#8c5038,#a15a46 48%,#78552d)!important;color:#fff0d9;border-color:#b77b55}
+:root[data-theme=dark] body[data-page="home"] .banner h2{color:#fff0d9}
+/* Lift the book cover gently above its frame on hover. */
+body:not([data-page="admin"]) .product-card{overflow:visible}
+body:not([data-page="admin"]) .product-cover{overflow:visible;isolation:isolate}
+body:not([data-page="admin"]) .product-cover img{border-radius:15px;position:relative;z-index:1;transition:transform 5s ease-in-out,box-shadow 5s ease-in-out;transform-origin:center}
+body:not([data-page="admin"]) .product-cover .stock-badge{z-index:2}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+body:not([data-page="admin"]) .product-cover:hover img{transform:translateY(-22px);box-shadow:0 15px 25px #492c3840}
+}
+@media(prefers-reduced-motion:reduce){body:not([data-page="admin"]) .product-cover img{transition:none}}
