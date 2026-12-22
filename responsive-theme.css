@@ -577,3 +577,18 @@ html[data-theme="dark"] body:not([data-page="admin"])::before {
 :root[data-theme=dark] body[data-page="contact"] .contact-message-form .btn{background:linear-gradient(115deg,#75449a,#a44883);color:#fff}
 :root[data-theme=dark] body[data-page="account"] .digital-download-item .btn:hover,
 :root[data-theme=dark] body[data-page="contact"] .contact-message-form .btn:hover{background:linear-gradient(115deg,#a84f9e,#c34f86 52%,#8059ba);color:#fff}
+
+/* Home call-to-action: dark mode only; leave light mode and footer unchanged. */
+:root[data-theme="dark"] body[data-page="home"] .banner{
+ background:linear-gradient(120deg,#202c46 0%,#39304e 52%,#503450 100%)!important;
+ border:1px solid #80678d!important;
+ color:#f8edf7!important;
+ box-shadow:0 10px 28px rgba(13,17,35,.28);
+}
+:root[data-theme="dark"] body[data-page="home"] .banner h2{color:#f8edf7!important}
+:root[data-theme="dark"] body[data-page="home"] .banner .btn.light{
+ background:linear-gradient(115deg,#51406d,#714466)!important;color:#fff0fa!important;border-color:#94749e!important;
+}
+:root[data-theme="dark"] body[data-page="home"] .banner .btn.light:hover{
+ background:linear-gradient(115deg,#68477d,#874d79)!important;color:#fff!important;
+}
