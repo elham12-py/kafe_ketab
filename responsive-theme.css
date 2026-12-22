@@ -505,3 +505,6 @@ body:not([data-page="admin"]) .products>.product-card{
 header .nav-cart[data-open-cart]{position:relative;display:inline-flex;align-items:center;justify-content:center;gap:0;min-width:42px;width:42px;height:42px;padding:0;flex:0 0 42px;font-size:0!important;line-height:1;border-radius:50%;}
 header .nav-cart[data-open-cart]::before{content:"";display:block;width:23px;height:23px;background:currentColor;mask:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M2 3h3l3 13h11l3-9H6'/%3E%3Ccircle cx='9' cy='20' r='1.5'/%3E%3Ccircle cx='18' cy='20' r='1.5'/%3E%3C/svg%3E") center/contain no-repeat;}
 header .nav-cart[data-open-cart] [data-cart-count]{position:absolute;top:-4px;left:-4px;display:grid;place-items:center;min-width:17px;height:17px;padding:0 3px;border-radius:20px;background:#d83e79;color:white;font-size:11px!important;line-height:1;font-weight:bold;}
+
+/* Header brand logo */
+header .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap} header .brand-logo{display:block;width:clamp(48px,6vw,76px);height:clamp(48px,6vw,76px);object-fit:contain;flex-shrink:0} @media(max-width:600px){header .brand-logo{width:48px;height:48px}header .brand{gap:5px}}
