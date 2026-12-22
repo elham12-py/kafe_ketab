@@ -387,3 +387,39 @@ body[data-page="home"] .banner .btn.light:hover{
 /* Original pink free-download button at rest. */
 body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):not(:hover){background:#ffe0ee;color:#a52a67;border-color:#e8cddd}
 :root[data-theme=dark] body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):not(:hover){background:var(--surface-soft);color:var(--accent);border-color:var(--edge)}
+
+/* Account workspace: match the management sidebar palette. */
+body[data-page="account"] .account-welcome{
+ background:linear-gradient(155deg,#603368,#32183f);color:#fff;
+ box-shadow:0 16px 40px #44244925;
+}
+body[data-page="account"] .account-welcome :is(.eyebrow,h2,p){color:#fff0f8}
+body[data-page="account"] .account-avatar{background:#ffffff20}
+body[data-page="account"] .account-logout{
+ background:#ffffff18;color:#fff0f8;border:1px solid #ffffff35;
+ box-shadow:none;transition:background .2s,box-shadow .2s,transform .2s;
+}
+body[data-page="account"] .account-logout:hover{
+ background:linear-gradient(110deg,#f05a72,#ed854e);color:#fff;
+ box-shadow:0 8px 18px #f05a7240;transform:translateY(-2px);
+}
+body[data-page="account"] .account-orders .eyebrow{color:#7540a0}
+body[data-page="account"] .account-orders .btn{
+ background:linear-gradient(155deg,#603368,#32183f);color:#fff;
+ transition:background .2s,box-shadow .2s,transform .2s;
+}
+body[data-page="account"] .account-orders .btn:hover{
+ background:linear-gradient(110deg,#f05a72,#ed854e);color:#fff;
+ box-shadow:0 8px 18px #f05a7240;
+}
+body[data-page="account"] .auth-art{
+ background:linear-gradient(155deg,#603368,#32183f);color:#fff;
+}
+body[data-page="account"] .auth-art p{color:#f4e7f5}
+body[data-page="account"] .auth-tab.active{color:#603368}
+body[data-page="account"] .auth-submit{
+ background:linear-gradient(155deg,#603368,#32183f);color:#fff;
+}
+body[data-page="account"] .auth-submit:hover{
+ background:linear-gradient(110deg,#f05a72,#ed854e);color:#fff;
+}
