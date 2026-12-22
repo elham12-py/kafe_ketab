@@ -41,3 +41,28 @@ footer{background:var(--surface-soft);color:var(--text)}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 .theme-toggle{width:34px;height:34px;min-height:0;padding:0;flex:0 0 34px;font-size:17px;line-height:1;border-radius:50%;box-sizing:border-box}.theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+
+/* Compact support panel: warm bookstore palette */
+.rainbow-support .support-panel{width:min(340px,calc(100vw - 24px));height:auto;max-height:calc(100dvh - 82px);border-radius:18px;background:var(--surface,#fffaf6);color:var(--text,#38263d);border:1px solid var(--edge,#e8d8e6);box-shadow:0 12px 35px #38204430}
+.rainbow-support .support-head{padding:10px 12px;gap:8px;background:linear-gradient(120deg,#a63268,#7950a5);color:white}
+.rainbow-support .support-head-icon{width:32px;height:32px;border-radius:10px;font-size:1.1rem}
+.rainbow-support .support-head b{font-size:.88rem}
+.rainbow-support .support-head small{font-size:.66rem;color:#fff0f8}
+.rainbow-support .support-head button{width:27px;height:27px;font-size:1.2rem}
+.rainbow-support .support-welcome{margin:8px 10px 4px;padding:7px 10px;border-radius:10px;background:var(--surface-soft,#fff0e8);border:1px solid var(--edge,#ecd6df)}
+.rainbow-support .support-welcome b{font-size:.8rem;color:var(--violet,#853c73)}
+.rainbow-support .support-welcome p{font-size:.72rem;line-height:1.6;margin:2px 0 0;color:var(--subtext,#705f67)}
+.rainbow-support .support-account{padding:2px 11px 5px;font-size:.67rem;color:var(--subtext,#658477)}
+.rainbow-support .support-tabs{padding:0 10px 5px;gap:5px}
+.rainbow-support .support-tabs button{padding:6px;font-size:.75rem;background:var(--surface-soft,#f3e7f2);color:var(--text,#60445f);border-radius:8px}
+.rainbow-support .support-tabs button.active{background:linear-gradient(110deg,#b53772,#8051a8);color:white}
+.rainbow-support .support-body{padding:0 10px 10px;overflow:auto;min-height:0}
+.rainbow-support .support-form label{gap:3px;margin:6px 0;font-size:.75rem;color:var(--text,#4b3546)}
+.rainbow-support .support-form input,.rainbow-support .support-form select,.rainbow-support .support-form textarea{padding:7px 9px;border-radius:8px;font-size:.78rem;background:var(--surface,#fff);color:var(--text,#3b2b3c);border-color:var(--edge,#e4d7e6)}
+.rainbow-support .support-form textarea{min-height:65px;height:65px}
+.rainbow-support .support-send{padding:8px 10px;min-height:0;font-size:.78rem;border-radius:9px;margin-top:3px;background:linear-gradient(110deg,#b53772,#8051a8);color:white}
+.rainbow-support .support-privacy{font-size:.62rem;margin-top:5px;color:var(--subtext,#786778)}
+.rainbow-support .support-ticket,.rainbow-support .support-login-card{background:var(--surface,#fff);color:var(--text,#51374e);border-color:var(--edge,#eee1eb);padding:9px}
+.rainbow-support .support-ticket b,.rainbow-support .support-login-card b{color:var(--text,#51374e)}
+.rainbow-support #rainbow-support-toggle{background:linear-gradient(120deg,#b53772,#8051a8);box-shadow:0 5px 16px #a6326838}
+:root[data-theme=dark] .rainbow-support .support-ticket blockquote{background:#263e3c;color:#bce8dc}
