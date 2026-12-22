@@ -522,3 +522,10 @@ body:not([data-page="admin"]){
 @media(max-width:760px){
  body:not([data-page="admin"]){background-attachment:scroll;background-size:cover;background-position:center top}
 }
+
+/* Keep the wallpaper viewport-sized on mobile, even on long pages. */
+@media(max-width:760px){
+ body:not([data-page="admin"]){background-image:none;position:relative;isolation:isolate}
+ body:not([data-page="admin"])::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.30),rgba(255,255,255,.30)),url("wallpaper-0186-1.webp");background-size:cover;background-position:center;background-repeat:no-repeat}
+ :root[data-theme="dark"] body:not([data-page="admin"])::before{background-image:linear-gradient(rgba(12,20,39,.22),rgba(12,20,39,.22)),url("wallpaper-0185-1.webp")}
+}
