@@ -508,3 +508,17 @@ header .nav-cart[data-open-cart] [data-cart-count]{position:absolute;top:-4px;le
 
 /* Header brand logo */
 header .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap} header .brand-logo{display:block;width:clamp(48px,6vw,76px);height:clamp(48px,6vw,76px);object-fit:contain;flex-shrink:0} @media(max-width:600px){header .brand-logo{width:48px;height:48px}header .brand{gap:5px}}
+
+/* Uploaded light / dark storefront wallpapers */
+body:not([data-page="admin"]){
+ background-color:#c4e5ee;
+ background-image:linear-gradient(rgba(255,255,255,.30),rgba(255,255,255,.30)),url("wallpaper-0186-1.webp");
+ background-size:cover;background-position:center center;background-repeat:no-repeat;background-attachment:fixed;
+}
+:root[data-theme="dark"] body:not([data-page="admin"]){
+ background-color:#172c46;
+ background-image:linear-gradient(rgba(12,20,39,.22),rgba(12,20,39,.22)),url("wallpaper-0185-1.webp");
+}
+@media(max-width:760px){
+ body:not([data-page="admin"]){background-attachment:scroll;background-size:cover;background-position:center top}
+}
