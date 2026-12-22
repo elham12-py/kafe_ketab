@@ -39,3 +39,5 @@ footer{background:var(--surface-soft);color:var(--text)}
 @media(max-width:720px){.products>.product-card{flex-basis:calc(50% - 8px)}.hero>div:first-child{flex-basis:100%}.hero .hero-art{flex-basis:100%;min-height:210px}.top{position:relative}.top nav{gap:7px}.top nav a,.top nav button{font-size:.85rem}.hero{border-radius:22px}.product-cover{height:clamp(135px,28vw,210px)}}
 @media(max-width:440px){.products>.product-card{flex-basis:100%}.top nav{justify-content:flex-start}.product-cover{height:210px}.product-bottom{gap:10px}.hero h1{font-size:1.9rem}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+.theme-toggle{width:34px;height:34px;min-height:0;padding:0;flex:0 0 34px;font-size:17px;line-height:1;border-radius:50%;box-sizing:border-box}.theme-toggle:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
