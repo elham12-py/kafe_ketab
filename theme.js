@@ -1,1 +1,14 @@
 (()=>{const root=document.documentElement;let theme;try{theme=localStorage.getItem('rainbow_theme')}catch{};const media=window.matchMedia('(prefers-color-scheme: dark)');if(theme!=='light'&&theme!=='dark')theme=media.matches?'dark':'light';root.dataset.theme=theme;function update(){const b=document.getElementById('theme-toggle');if(!b)return;const dark=root.dataset.theme==='dark';b.textContent=dark?'☀️':'🌙';b.title=dark?'حالت روشن':'حالت تیره';b.setAttribute('aria-label',dark?'تغییر به حالت روشن':'تغییر به حالت تیره');b.setAttribute('aria-pressed',String(dark))}function init(){const nav=document.querySelector('.top nav')||document.querySelector('.top')||document.body;if(document.getElementById('theme-toggle'))return;const b=document.createElement('button');b.type='button';b.id='theme-toggle';b.className='theme-toggle';b.onclick=()=>{root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';try{localStorage.setItem('rainbow_theme',root.dataset.theme)}catch{}update()};nav.append(b);update()}if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',init);else init();media.addEventListener('change',e=>{let saved;try{saved=localStorage.getItem('rainbow_theme')}catch{}if(!saved){root.dataset.theme=e.matches?'dark':'light';update()}})})();
+/* Compact storefront navigation on phones */
+(()=>{function setup(){
+ const top=document.querySelector('body:not([data-page="admin"]) .top'),nav=top?.querySelector('nav');if(!nav||top.querySelector('.mobile-menu-toggle'))return;
+ const cart=nav.querySelector('[data-open-cart]'), mq=matchMedia('(max-width: 760px)');
+ const toggle=document.createElement('button');toggle.type='button';toggle.className='mobile-menu-toggle';toggle.setAttribute('aria-label','باز کردن منو');toggle.setAttribute('aria-expanded','false');toggle.innerHTML='<span aria-hidden="true">☰</span><span>منو</span>';
+ nav.id=nav.id||'store-navigation';toggle.setAttribute('aria-controls',nav.id);top.insertBefore(toggle,nav);
+ const anchor=document.createComment('cart position');if(cart)nav.insertBefore(anchor,cart);
+ function close(){top.classList.remove('menu-open');toggle.setAttribute('aria-expanded','false');toggle.setAttribute('aria-label','باز کردن منو')}
+ function layout(){close();if(cart){if(mq.matches)top.insertBefore(cart,toggle);else nav.insertBefore(cart,anchor.nextSibling)}}
+ toggle.onclick=()=>{const open=top.classList.toggle('menu-open');toggle.setAttribute('aria-expanded',String(open));toggle.setAttribute('aria-label',open?'بستن منو':'باز کردن منو')};
+ document.addEventListener('click',e=>{if(!top.contains(e.target))close()});nav.addEventListener('click',e=>{if(e.target.closest('a,button:not(.theme-toggle)'))close()});
+ document.addEventListener('keydown',e=>{if(e.key==='Escape')close()});mq.addEventListener('change',layout);layout();
+ }if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',setup);else setup()})();
