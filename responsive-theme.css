@@ -355,3 +355,17 @@ body:not([data-page="admin"]) footer{
  background:linear-gradient(120deg,#39284e,#542c49 55%,#283d50);
  color:#f7edf8;border-color:var(--edge);
 }
+
+/* Footer: same gradient as the home hero, for both footer markup variants. */
+:root body:not([data-page="admin"]) footer,
+:root body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(125deg,#ead8bd 0%,#fbf3e4 54%,#d6b895 100%)!important;
+ color:#3b281d!important;border-color:#dfc7a5!important;
+}
+:root body:not([data-page="admin"]) footer :is(strong,p,small,a){color:#3b281d!important}
+:root[data-theme=dark] body:not([data-page="admin"]) footer,
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(120deg,#39284e,#542c49 55%,#283d50)!important;
+ color:#f7edf8!important;border-color:#4c3a57!important;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) footer :is(strong,p,small,a){color:#f7edf8!important}
