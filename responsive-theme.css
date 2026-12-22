@@ -460,3 +460,26 @@ body:not([data-page="admin"]) footer a:hover{color:#7540a0!important;text-decora
 :root[data-theme=dark] body:not([data-page="admin"]) footer :is(strong,h2,h3){color:#d0b2ff!important}
 :root[data-theme=dark] body:not([data-page="admin"]) footer :is(a,.eyebrow){color:#ffa5cf!important}
 :root[data-theme=dark] body:not([data-page="admin"]) footer :is(p,small){color:#f2cce2!important}
+
+/* Unified footer: visible lavender and rose accents on every storefront page. */
+:root body:not([data-page="admin"]) footer,
+:root body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(125deg,#d9bce9 0%,#f2d3e6 45%,#e6b2cf 100%)!important;
+ border-top:3px solid #a76aaf!important;
+ color:#512b65!important;
+}
+:root body:not([data-page="admin"]) footer :is(strong,h2,h3){color:#71359b!important}
+:root body:not([data-page="admin"]) footer :is(p,small){color:#663c71!important}
+:root body:not([data-page="admin"]) footer a{color:#a12768!important;transition:color .2s,background .2s}
+:root body:not([data-page="admin"]) footer a:hover{
+ color:#642a91!important;background:#f8e0ef!important;text-decoration:underline;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) footer,
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(120deg,#422455 0%,#663651 55%,#442a62 100%)!important;
+ border-color:#a66a9d!important;color:#f8e6f4!important;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) footer :is(strong,h2,h3){color:#dec1ff!important}
+:root[data-theme=dark] body:not([data-page="admin"]) footer :is(p,small){color:#f3d9ec!important}
+:root[data-theme=dark] body:not([data-page="admin"]) footer a{color:#ffafd6!important}
+:root[data-theme=dark] body:not([data-page="admin"]) footer a:hover{color:#fff!important;background:#744566!important}
