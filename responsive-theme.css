@@ -261,3 +261,18 @@ body[data-page="contact"] .contact-message-form .btn{background:linear-gradient(
 :root[data-theme=dark] body:not([data-page="admin"]) :is(.work-history-form,.work-experience-form,.career-form) :is(input,textarea,select){
  background:#392b26;color:#fff1df;border-color:#94674e;
 }
+
+/* More pronounced, quicker book-cover hover. */
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+body:not([data-page="admin"]) .product-cover img{transition:transform .65s cubic-bezier(.22,.75,.3,1),box-shadow .65s ease}
+body:not([data-page="admin"]) .product-cover:hover img{transform:translateY(-42px) scale(1.05);box-shadow:0 20px 30px #49302455}
+}
+/* Digital downloads: warm command-panel color transitions. */
+body[data-page="account"] #my-downloads{padding:14px;border-radius:16px;background:linear-gradient(115deg,#fff1e2,#ffdcc8 48%,#fff0c4);color:#56333a;border:1px solid #e8b99b}
+body[data-page="account"] .digital-download-item{background:linear-gradient(115deg,#fff6e9,#ffdfce 48%,#ffe8ae);color:#56333a;border:1px solid #e7b59a;border-radius:14px;transition:background .3s ease,box-shadow .3s ease,transform .3s ease}
+body[data-page="account"] .digital-download-item:hover{background:linear-gradient(115deg,#ffd0a8,#ffb7a0 48%,#ffe18b);box-shadow:0 7px 18px #a4542525}
+body[data-page="account"] .digital-download-item .btn{background:linear-gradient(115deg,#b65b42,#85402e);color:#fff4e5}
+:root[data-theme=dark] body[data-page="account"] #my-downloads{background:linear-gradient(115deg,#57382d,#704235 48%,#58442e);color:#fff0df;border-color:#94674e}
+:root[data-theme=dark] body[data-page="account"] .digital-download-item{background:linear-gradient(115deg,#674235,#824d3c 48%,#685036);color:#fff0df;border-color:#a47759}
+:root[data-theme=dark] body[data-page="account"] .digital-download-item:hover{background:linear-gradient(115deg,#82503d,#995b47 48%,#785d3c)}
+:root[data-theme=dark] body[data-page="account"] .digital-download-item small,:root[data-theme=dark] body[data-page="account"] #my-downloads .muted{color:#f0d7bf}
