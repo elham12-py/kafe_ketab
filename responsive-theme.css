@@ -423,3 +423,40 @@ body[data-page="account"] .auth-submit{
 body[data-page="account"] .auth-submit:hover{
  background:linear-gradient(110deg,#f05a72,#ed854e);color:#fff;
 }
+
+/* Contact form: account workspace purple, with readable fields. */
+body[data-page="contact"] .contact-form-card{
+ background:linear-gradient(155deg,#603368,#32183f);color:#fff;
+ border-color:#704b78;box-shadow:0 16px 40px #44244925;
+}
+body[data-page="contact"] .contact-form-card :is(h2,p,label){color:#fff0f8}
+body[data-page="contact"] .contact-form-card :is(input,textarea,select){
+ background:#fff;color:#39243a;border-color:#d8b8df;
+}
+body[data-page="contact"] .contact-form-card .btn{
+ background:linear-gradient(155deg,#603368,#32183f);color:#fff;border:1px solid #d5afd8;
+}
+body[data-page="contact"] .contact-form-card .btn:hover{
+ background:linear-gradient(110deg,#f05a72,#ed854e);color:#fff;
+}
+/* Add-to-cart: original pink at rest, richer gradient on hover only. */
+body:not([data-page="admin"]) .product-card:not(:has(.price strong)) .add-btn:not(:disabled){
+ background:#ffe0ee;color:#a52a67;border:1px solid #e8cddd;
+}
+body:not([data-page="admin"]) .product-card:not(:has(.price strong)) .add-btn:not(:disabled):hover{
+ background:linear-gradient(115deg,#f6a875,#ed8069 48%,#f6c55b);color:#452719;border-color:#d88e66;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .product-card:not(:has(.price strong)) .add-btn:not(:disabled):not(:hover){
+ background:var(--surface-soft);color:var(--accent);border-color:var(--edge);
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .product-card:not(:has(.price strong)) .add-btn:not(:disabled):hover{
+ background:linear-gradient(115deg,#a65d45,#b76b50 48%,#98713e);color:#fff3e2;
+}
+/* Footer typography echoes the hero's purple and pink accents. */
+body:not([data-page="admin"]) footer :is(strong,h2,h3){color:#7540a0!important}
+body:not([data-page="admin"]) footer :is(a,.eyebrow){color:#a52a67!important}
+body:not([data-page="admin"]) footer :is(p,small){color:#704267!important}
+body:not([data-page="admin"]) footer a:hover{color:#7540a0!important;text-decoration:underline}
+:root[data-theme=dark] body:not([data-page="admin"]) footer :is(strong,h2,h3){color:#d0b2ff!important}
+:root[data-theme=dark] body:not([data-page="admin"]) footer :is(a,.eyebrow){color:#ffa5cf!important}
+:root[data-theme=dark] body:not([data-page="admin"]) footer :is(p,small){color:#f2cce2!important}
