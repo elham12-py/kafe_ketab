@@ -66,3 +66,26 @@ footer{background:var(--surface-soft);color:var(--text)}
 .rainbow-support .support-ticket b,.rainbow-support .support-login-card b{color:var(--text,#51374e)}
 .rainbow-support #rainbow-support-toggle{background:linear-gradient(120deg,#b53772,#8051a8);box-shadow:0 5px 16px #a6326838}
 :root[data-theme=dark] .rainbow-support .support-ticket blockquote{background:#263e3c;color:#bce8dc}
+
+/* Contact page and shared footer */
+.contact-grid{display:flex;flex-wrap:wrap;gap:20px;align-items:flex-start;margin:20px 0 36px}
+.contact-grid>.panel{flex:1 1 320px;min-width:0;background:var(--surface);color:var(--text);border:1px solid var(--edge);border-radius:20px;padding:clamp(16px,3vw,30px)}
+.contact-grid h2{color:var(--violet);margin:0 0 10px}
+.contact-info{border-top:4px solid var(--mint)!important}
+.contact-form-card{border-top:4px solid var(--accent)!important}
+#contact-text{white-space:pre-wrap;line-height:1.9;color:var(--text)}
+.contact-message-form{display:grid;gap:12px}
+.contact-message-form label{display:grid;gap:5px;font-weight:600;color:var(--text)}
+.contact-message-form input,.contact-message-form select,.contact-message-form textarea{width:100%;box-sizing:border-box;padding:10px 12px;border:1px solid var(--edge);border-radius:10px;background:var(--surface-soft);color:var(--text);font:inherit}
+.contact-message-form input:focus,.contact-message-form select:focus,.contact-message-form textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.contact-message-form textarea{resize:vertical;min-height:90px}
+.contact-result{color:var(--text);font-size:.85rem;margin:0}
+footer.store-footer{background:var(--surface-soft);color:var(--text);border-top:1px solid var(--edge);padding:24px 4% 14px;transition:background .2s,color .2s}
+.store-footer-inner{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:16px;max-width:1320px;margin:auto}
+.store-footer-inner strong{color:var(--violet);font-size:1.1rem}
+.store-footer-inner p{color:var(--subtext);margin:5px 0}
+.store-footer-inner nav{display:flex;flex-wrap:wrap;gap:8px 16px}
+.store-footer-inner a{color:var(--accent);text-decoration:none}
+.store-footer-inner a:hover{text-decoration:underline}
+footer.store-footer>small{display:block;color:var(--subtext);border-top:1px solid var(--edge);margin-top:16px;padding-top:10px;text-align:center}
+@media(max-width:600px){.contact-grid{gap:12px}.contact-grid>.panel{flex-basis:100%}.store-footer-inner{align-items:flex-start;flex-direction:column}}
