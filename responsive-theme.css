@@ -335,3 +335,23 @@ body:not([data-page="admin"]) .top nav a{color:inherit}
 :root[data-theme=dark] body:not([data-page="admin"]) .top{background:var(--surface);color:var(--text);border-color:var(--edge)}
 :root[data-theme=dark] body:not([data-page="admin"]) .top .brand{color:var(--violet)}
 @media(max-width:760px){body:not([data-page="admin"]) .top nav a{color:var(--text)!important}}
+
+/* Header: original surface at rest, coffee gradient only on hover. */
+body:not([data-page="admin"]) .top{background:var(--surface);color:var(--text);transition:background .25s ease}
+@media(hover:hover){
+ body:not([data-page="admin"]) .top:hover{background:var(--coffee-light);color:#4d2b20}
+ body:not([data-page="admin"]) .top:hover .brand,
+ body:not([data-page="admin"]) .top:hover nav a{color:#4d2b20!important}
+ :root[data-theme=dark] body:not([data-page="admin"]) .top:hover{background:var(--coffee-dark);color:#fff0dd}
+ :root[data-theme=dark] body:not([data-page="admin"]) .top:hover .brand,
+ :root[data-theme=dark] body:not([data-page="admin"]) .top:hover nav a{color:#fff0dd!important}
+}
+/* Match the actual hero background, including the footer without a class. */
+body:not([data-page="admin"]) footer{
+ background:linear-gradient(125deg,#ead8bd 0%,#fbf3e4 54%,#d6b895 100%);
+ color:#3b281d;border-color:#dfc7a5;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) footer{
+ background:linear-gradient(120deg,#39284e,#542c49 55%,#283d50);
+ color:#f7edf8;border-color:var(--edge);
+}
