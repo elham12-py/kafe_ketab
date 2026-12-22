@@ -533,3 +533,25 @@ html[data-theme="dark"] body:not([data-page="admin"])::before {
  background-image:linear-gradient(rgba(12,20,39,.12),rgba(12,20,39,.12)),url("./wallpaper-0185-1.webp");
  background-size:cover; background-position:center center; background-repeat:no-repeat;
 }
+
+/* Night collection: cohesive midnight-blue and plum book cards */
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card{
+ background:linear-gradient(155deg,#292b43 0%,#242438 58%,#30263c 100%);
+ border:1px solid #625477; color:#f8edf7;
+ box-shadow:0 7px 20px rgba(8,12,30,.32),inset 0 1px 0 rgba(212,188,255,.10);
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card .product-cover{
+ background:linear-gradient(145deg,#303750,#3c304c) !important;
+ border:1px solid #625571; box-shadow:inset 0 1px 8px rgba(10,12,28,.25);
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card h3{color:#e5ccff}
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card .product-author{color:#c8bdd4}
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card .price{color:#ffb6d6}
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card:hover,
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card:focus-within{
+ background:linear-gradient(155deg,#34344f,#30263e);border-color:#b997dc;
+ box-shadow:0 10px 26px rgba(12,13,35,.38),0 0 14px rgba(176,132,235,.16);
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .products>.product-card .add-btn:not(:disabled):not(:hover){
+ background:#443450;color:#ffd2e6;border-color:#785779;
+}
