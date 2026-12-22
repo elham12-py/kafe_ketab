@@ -509,37 +509,13 @@ header .nav-cart[data-open-cart] [data-cart-count]{position:absolute;top:-4px;le
 /* Header brand logo */
 header .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap} header .brand-logo{display:block;width:clamp(48px,6vw,76px);height:clamp(48px,6vw,76px);object-fit:contain;flex-shrink:0} @media(max-width:600px){header .brand-logo{width:48px;height:48px}header .brand{gap:5px}}
 
-/* Uploaded light / dark storefront wallpapers */
-body:not([data-page="admin"]){
- background-color:#c4e5ee;
- background-image:linear-gradient(rgba(255,255,255,.30),rgba(255,255,255,.30)),url("wallpaper-0186-1.webp");
- background-size:cover;background-position:center center;background-repeat:no-repeat;background-attachment:fixed;
-}
+
+/* Night wallpaper only; light mode uses the original storefront background. */
 :root[data-theme="dark"] body:not([data-page="admin"]){
  background-color:#172c46;
  background-image:linear-gradient(rgba(12,20,39,.22),rgba(12,20,39,.22)),url("wallpaper-0185-1.webp");
+ background-size:cover;background-position:center;background-repeat:no-repeat;background-attachment:fixed;
 }
 @media(max-width:760px){
- body:not([data-page="admin"]){background-attachment:scroll;background-size:cover;background-position:center top}
-}
-
-/* Keep the wallpaper viewport-sized on mobile, even on long pages. */
-@media(max-width:760px){
- body:not([data-page="admin"]){background-image:none;position:relative;isolation:isolate}
- body:not([data-page="admin"])::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.30),rgba(255,255,255,.30)),url("wallpaper-0186-1.webp");background-size:cover;background-position:center;background-repeat:no-repeat}
- :root[data-theme="dark"] body:not([data-page="admin"])::before{background-image:linear-gradient(rgba(12,20,39,.22),rgba(12,20,39,.22)),url("wallpaper-0185-1.webp")}
-}
-
-/* Explicit viewport wallpaper, independent of body backgrounds. */
-html[data-theme="light"]:has(body:not([data-page="admin"])) {
- background: #c4e5ee url("wallpaper-0186-1.webp") center center / cover no-repeat fixed !important;
-}
-html[data-theme="dark"]:has(body:not([data-page="admin"])) {
- background: #172c46 url("wallpaper-0185-1.webp") center center / cover no-repeat fixed !important;
-}
-html:has(body:not([data-page="admin"])) body:not([data-page="admin"]) {
- background: transparent !important; isolation:auto !important;
-}
-html:has(body:not([data-page="admin"])) body:not([data-page="admin"])::before {
- content:none !important;
+ :root[data-theme="dark"] body:not([data-page="admin"]){background-attachment:scroll;background-position:center top;}
 }
