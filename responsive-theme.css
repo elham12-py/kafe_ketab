@@ -592,3 +592,22 @@ html[data-theme="dark"] body:not([data-page="admin"])::before {
 :root[data-theme="dark"] body[data-page="home"] .banner .btn.light:hover{
  background:linear-gradient(115deg,#68477d,#874d79)!important;color:#fff!important;
 }
+
+/* Contact page: midnight palette, dark mode only */
+:root[data-theme="dark"] body[data-page="contact"] :is(.contact-info,.contact-form-card){
+ background:linear-gradient(145deg,#242d46,#38304b 65%,#442e48)!important;
+ border-color:#80678d!important;color:#f8edf7!important;
+ box-shadow:0 8px 24px rgba(13,17,35,.25);
+}
+:root[data-theme="dark"] body[data-page="contact"] :is(.contact-info,.contact-form-card) :is(h2,label,p),
+:root[data-theme="dark"] body[data-page="contact"] #contact-text{color:#f8edf7!important}
+:root[data-theme="dark"] body[data-page="contact"] .contact-message-form :is(input,textarea,select){
+ background:#29273e!important;color:#f8edf7!important;border:1px solid #80678d!important;
+}
+:root[data-theme="dark"] body[data-page="contact"] .contact-message-form :is(input,textarea)::placeholder{color:#c7b9d1!important}
+:root[data-theme="dark"] body[data-page="contact"] .contact-message-form .btn{
+ background:linear-gradient(115deg,#51406d,#714466)!important;color:#fff0fa!important;
+}
+:root[data-theme="dark"] body[data-page="contact"] .contact-message-form .btn:hover{
+ background:linear-gradient(115deg,#68477d,#874d79)!important;
+}
