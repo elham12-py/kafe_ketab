@@ -611,3 +611,16 @@ html[data-theme="dark"] body:not([data-page="admin"])::before {
 :root[data-theme="dark"] body[data-page="contact"] .contact-message-form .btn:hover{
  background:linear-gradient(115deg,#68477d,#874d79)!important;
 }
+
+/* Contact form details, exclusively in dark mode */
+:root[data-theme="dark"] body[data-page="contact"] #contact-form-host .btn{
+ background:linear-gradient(115deg,#51406d,#714466)!important;color:#fff0fa!important;border:1px solid #94749e!important;
+}
+:root[data-theme="dark"] body[data-page="contact"] #contact-form-host .btn:hover{
+ background:linear-gradient(115deg,#68477d,#874d79)!important;
+}
+:root[data-theme="dark"] body[data-page="contact"] .contact-message-form :is(input,textarea,select):focus{
+ outline:2px solid #c59cdb!important;outline-offset:2px;
+ background:#322d48!important;
+}
+:root[data-theme="dark"] body[data-page="contact"] .contact-message-form select option{background:#29273e;color:#f8edf7}
