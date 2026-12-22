@@ -529,3 +529,17 @@ body:not([data-page="admin"]){
  body:not([data-page="admin"])::before{content:"";position:fixed;inset:0;z-index:-1;pointer-events:none;background-image:linear-gradient(rgba(255,255,255,.30),rgba(255,255,255,.30)),url("wallpaper-0186-1.webp");background-size:cover;background-position:center;background-repeat:no-repeat}
  :root[data-theme="dark"] body:not([data-page="admin"])::before{background-image:linear-gradient(rgba(12,20,39,.22),rgba(12,20,39,.22)),url("wallpaper-0185-1.webp")}
 }
+
+/* Explicit viewport wallpaper, independent of body backgrounds. */
+html[data-theme="light"]:has(body:not([data-page="admin"])) {
+ background: #c4e5ee url("wallpaper-0186-1.webp") center center / cover no-repeat fixed !important;
+}
+html[data-theme="dark"]:has(body:not([data-page="admin"])) {
+ background: #172c46 url("wallpaper-0185-1.webp") center center / cover no-repeat fixed !important;
+}
+html:has(body:not([data-page="admin"])) body:not([data-page="admin"]) {
+ background: transparent !important; isolation:auto !important;
+}
+html:has(body:not([data-page="admin"])) body:not([data-page="admin"])::before {
+ content:none !important;
+}
