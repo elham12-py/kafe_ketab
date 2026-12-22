@@ -210,3 +210,13 @@ body:not([data-page="admin"]) footer.store-footer,:root[data-theme=light] body:n
 body:not([data-page="admin"]) footer.store-footer .store-footer-inner strong,body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,body:not([data-page="admin"]) footer.store-footer>small,body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#42271e}
 :root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{background:linear-gradient(135deg,#633b2d,#3d241c);color:#ffead6;border-color:#80513d}
 :root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner strong,:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer>small,:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#ffead6}
+
+/* Home: pre-footer invitation, orange and cream palette */
+body[data-page="home"] .banner{background:linear-gradient(125deg,#d86b27 0%,#ed984e 48%,#f8dfb6 100%);color:#4d291b;border:1px solid #e8ad76;border-radius:24px;box-shadow:0 10px 28px #a4542525;}
+body[data-page="home"] .banner h2{color:#4d291b;}
+body[data-page="home"] .banner .btn{background:#fff1d9;color:#663517;border:1px solid #e9c18d;}
+body[data-page="home"] .banner .btn:hover{background:#fff8eb;color:#492415;}
+:root[data-theme=dark] body[data-page="home"] .banner{background:linear-gradient(125deg,#753818,#a95123 52%,#d98a48);color:#fff0d9;border-color:#a45b32;}
+:root[data-theme=dark] body[data-page="home"] .banner h2{color:#fff0d9;}
+:root[data-theme=dark] body[data-page="home"] .banner .btn{background:#f6d5a5;color:#4b2717;}
+@media(max-width:600px){body[data-page="home"] .banner{border-radius:18px;}}
