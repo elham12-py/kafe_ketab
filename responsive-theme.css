@@ -89,3 +89,13 @@ footer.store-footer{background:var(--surface-soft);color:var(--text);border-top:
 .store-footer-inner a:hover{text-decoration:underline}
 footer.store-footer>small{display:block;color:var(--subtext);border-top:1px solid var(--edge);margin-top:16px;padding-top:10px;text-align:center}
 @media(max-width:600px){.contact-grid{gap:12px}.contact-grid>.panel{flex-basis:100%}.store-footer-inner{align-items:flex-start;flex-direction:column}}
+
+/* Theme-aware bottom sections, including the home page closing banner. */
+body:not([data-page="admin"]) footer.store-footer{background:var(--surface-soft);color:var(--text);border-color:var(--edge)}
+body:not([data-page="admin"]) .banner{background:linear-gradient(115deg,#7540a0,#b52a70);color:#fff;border:1px solid var(--edge)}
+body:not([data-page="admin"]) .banner h2{color:inherit}
+:root[data-theme=dark] body:not([data-page="admin"]) .banner{background:linear-gradient(115deg,#392950,#672b4d);color:#f7edf8}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{background:#30253e;color:var(--text)}
+:root[data-theme=light] body:not([data-page="admin"]) footer.store-footer{background:#fff5fa;color:var(--text)}
+.contact-intro{color:var(--subtext);margin:0 0 16px;line-height:1.8}
+.contact-form-card .contact-message-form button{justify-self:start}
