@@ -276,3 +276,39 @@ body[data-page="account"] .digital-download-item .btn{background:linear-gradient
 :root[data-theme=dark] body[data-page="account"] .digital-download-item{background:linear-gradient(115deg,#674235,#824d3c 48%,#685036);color:#fff0df;border-color:#a47759}
 :root[data-theme=dark] body[data-page="account"] .digital-download-item:hover{background:linear-gradient(115deg,#82503d,#995b47 48%,#785d3c)}
 :root[data-theme=dark] body[data-page="account"] .digital-download-item small,:root[data-theme=dark] body[data-page="account"] #my-downloads .muted{color:#f0d7bf}
+
+/* Shared coffeehouse gradients: header, footer and home actions. */
+body:not([data-page="admin"]){
+ --coffee-light:linear-gradient(115deg,#ffd0a8 0%,#ffb7a0 48%,#ffe18b 100%);
+ --coffee-dark:linear-gradient(115deg,#70412e 0%,#8a4c39 48%,#654a2e 100%);
+ --coffee-action:linear-gradient(115deg,#f6bd92 0%,#ed967d 48%,#f6d378 100%);
+ --coffee-action-hover:linear-gradient(115deg,#eaa273 0%,#df8069 48%,#edbd5e 100%);
+}
+body:not([data-page="admin"]) .top,
+body:not([data-page="admin"]) footer.store-footer{
+ background:var(--coffee-light);color:#4d2b20;border-color:#e4aa80;
+}
+body:not([data-page="admin"]) .top .brand,
+body:not([data-page="admin"]) .top nav a,
+body:not([data-page="admin"]) footer.store-footer :is(strong,p,small,a){color:#4d2b20}
+body[data-page="home"] :is(.add-btn,.product-bottom .btn,.product-bottom .small-btn,.banner .btn,.hero .btn){
+ background:var(--coffee-action);color:#452719;border:1px solid #d88e66;
+ transition:background .25s,box-shadow .25s,transform .25s;
+}
+body[data-page="home"] :is(.add-btn,.product-bottom .btn,.product-bottom .small-btn,.banner .btn,.hero .btn):not(:disabled):hover{
+ background:var(--coffee-action-hover);box-shadow:0 6px 16px #874a3038;transform:translateY(-2px);
+}
+:root[data-theme=dark] body:not([data-page="admin"]){
+ --coffee-action:linear-gradient(115deg,#78452f 0%,#934f3b 48%,#72532f 100%);
+ --coffee-action-hover:linear-gradient(115deg,#90563a 0%,#a65d45 48%,#89643a 100%);
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .top,
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{
+ background:var(--coffee-dark);color:#fff0dd;border-color:#986449;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .top .brand,
+:root[data-theme=dark] body:not([data-page="admin"]) .top nav a,
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer :is(strong,p,small,a){color:#fff0dd}
+:root[data-theme=dark] body[data-page="home"] :is(.add-btn,.product-bottom .btn,.product-bottom .small-btn,.banner .btn,.hero .btn){
+ color:#fff3e2;border-color:#a66e4d;
+}
