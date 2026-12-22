@@ -236,3 +236,28 @@ body:not([data-page="admin"]) .product-cover .stock-badge{z-index:2}
 body:not([data-page="admin"]) .product-cover:hover img{transform:translateY(-22px);box-shadow:0 15px 25px #492c3840}
 }
 @media(prefers-reduced-motion:reduce){body:not([data-page="admin"]) .product-cover img{transition:none}}
+
+/* Contact and work-history forms: command-panel inspired peach / cream. */
+body[data-page="contact"] .contact-form-card,
+body[data-page="contact"] .contact-info,
+body:not([data-page="admin"]) :is(.work-history-form,.work-experience-form,.career-form){
+ background:linear-gradient(115deg,#fff3e8,#ffe4d5 48%,#fff5cf);
+ border:1px solid #efc5aa;color:#56333a;box-shadow:0 10px 28px #a663421a;
+}
+body[data-page="contact"] .contact-form-card :is(h2,label),
+body[data-page="contact"] .contact-info h2{color:#603b32}
+body[data-page="contact"] .contact-message-form :is(input,textarea,select),
+body:not([data-page="admin"]) :is(.work-history-form,.work-experience-form,.career-form) :is(input,textarea,select){
+ background:#fffaf4;color:#493128;border:1px solid #dcb89e;
+}
+body[data-page="contact"] .contact-message-form .btn{background:linear-gradient(115deg,#bd6546,#9d503b);color:#fff8ee}
+:root[data-theme=dark] body[data-page="contact"] :is(.contact-form-card,.contact-info),
+:root[data-theme=dark] body:not([data-page="admin"]) :is(.work-history-form,.work-experience-form,.career-form){
+ background:linear-gradient(115deg,#603d33,#75483c 48%,#55432e);border-color:#9c6a50;color:#fff0df;
+}
+:root[data-theme=dark] body[data-page="contact"] :is(.contact-form-card,.contact-info) :is(h2,label,p),
+:root[data-theme=dark] body[data-page="contact"] .contact-message-form label{color:#fff0df}
+:root[data-theme=dark] body[data-page="contact"] .contact-message-form :is(input,textarea,select),
+:root[data-theme=dark] body:not([data-page="admin"]) :is(.work-history-form,.work-experience-form,.career-form) :is(input,textarea,select){
+ background:#392b26;color:#fff1df;border-color:#94674e;
+}
