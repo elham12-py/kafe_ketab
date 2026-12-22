@@ -327,3 +327,11 @@ body:not([data-page="admin"]) footer.store-footer :is(strong,p,small,a){color:#5
 }
 :root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer :is(strong,p,small,a),
 :root[data-theme=dark] body:not([data-page="admin"]) .top .brand{color:#f7edf8}
+
+/* Restore the original storefront header, independent of footer colors. */
+body:not([data-page="admin"]) .top{background:var(--surface);color:var(--text);border-color:var(--edge)}
+body:not([data-page="admin"]) .top .brand{color:var(--violet)}
+body:not([data-page="admin"]) .top nav a{color:inherit}
+:root[data-theme=dark] body:not([data-page="admin"]) .top{background:var(--surface);color:var(--text);border-color:var(--edge)}
+:root[data-theme=dark] body:not([data-page="admin"]) .top .brand{color:var(--violet)}
+@media(max-width:760px){body:not([data-page="admin"]) .top nav a{color:var(--text)!important}}
