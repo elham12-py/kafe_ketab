@@ -556,36 +556,24 @@ html[data-theme="dark"] body:not([data-page="admin"])::before {
  background:#443450;color:#ffd2e6;border-color:#785779;
 }
 
-/* Replace coffee-brown interaction colors with plum and rose across the storefront. */
-body:not([data-page="admin"]){
- --coffee-light:linear-gradient(115deg,#f1d9fa,#fbd7e8 52%,#e0d5ff);
- --coffee-dark:linear-gradient(115deg,#30223f,#493052 52%,#302c50);
- --coffee-action:linear-gradient(115deg,#78469c,#a04483 52%,#694e9d);
- --coffee-action-hover:linear-gradient(115deg,#a84f9e,#c34f86 52%,#8059ba);
-}
+
+/* Dark mode only: replace brown with plum and rose. */
 :root[data-theme=dark] body:not([data-page="admin"]){
+ --coffee-dark:linear-gradient(115deg,#30223f,#493052 52%,#302c50);
  --coffee-action:linear-gradient(115deg,#49355f,#633b60 52%,#3e385e);
  --coffee-action-hover:linear-gradient(115deg,#68477d,#874d79 52%,#595080);
 }
 @media(hover:hover){
- body:not([data-page="admin"]) .top:hover{background:var(--coffee-light);color:#542b68}
- body:not([data-page="admin"]) .top:hover :is(.brand,nav a){color:#542b68!important}
  :root[data-theme=dark] body:not([data-page="admin"]) .top:hover{background:var(--coffee-dark);color:#f7edf8}
  :root[data-theme=dark] body:not([data-page="admin"]) .top:hover :is(.brand,nav a){color:#f7edf8!important}
-}
-body:not([data-page="admin"]) .btn.light:hover,
-body:not([data-page="admin"]) .product-card .add-btn:not(:disabled):hover,
-body[data-page="home"] .banner .btn.light:hover{
- background:linear-gradient(115deg,#e9d5fa,#f8c7e0 52%,#d6c6f7);color:#542b68;border-color:#b58ad0;
 }
 :root[data-theme=dark] body:not([data-page="admin"]) .btn.light:hover,
 :root[data-theme=dark] body:not([data-page="admin"]) .product-card .add-btn:not(:disabled):hover,
 :root[data-theme=dark] body[data-page="home"] .banner .btn.light:hover{
  background:linear-gradient(115deg,#63457c,#794668 52%,#504477);color:#fff0fa;border-color:#a47db7;
 }
-body[data-page="account"] .digital-download-item:hover{background:linear-gradient(115deg,#f1dafa,#f9d1e6 52%,#e4d8ff);box-shadow:0 7px 18px #804e9a25}
 :root[data-theme=dark] body[data-page="account"] .digital-download-item:hover{background:linear-gradient(115deg,#49365d,#633c60 52%,#3e385e)}
-body[data-page="account"] .digital-download-item .btn,
-body[data-page="contact"] .contact-message-form .btn{background:linear-gradient(115deg,#75449a,#a44883);color:#fff}
-body[data-page="account"] .digital-download-item .btn:hover,
-body[data-page="contact"] .contact-message-form .btn:hover{background:linear-gradient(115deg,#a84f9e,#c34f86 52%,#8059ba);color:#fff}
+:root[data-theme=dark] body[data-page="account"] .digital-download-item .btn,
+:root[data-theme=dark] body[data-page="contact"] .contact-message-form .btn{background:linear-gradient(115deg,#75449a,#a44883);color:#fff}
+:root[data-theme=dark] body[data-page="account"] .digital-download-item .btn:hover,
+:root[data-theme=dark] body[data-page="contact"] .contact-message-form .btn:hover{background:linear-gradient(115deg,#a84f9e,#c34f86 52%,#8059ba);color:#fff}
