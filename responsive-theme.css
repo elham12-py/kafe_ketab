@@ -179,3 +179,20 @@ body:not([data-page="admin"]) .qty-control button{background:var(--surface-soft)
 .shop-category-chip{font:inherit;font-size:.88rem;border:1px solid var(--edge);border-radius:24px;padding:7px 14px;background:var(--surface);color:var(--text);cursor:pointer;transition:background .2s,box-shadow .2s}
 .shop-category-chip:hover,.shop-category-chip[aria-pressed="true"]{background:var(--surface-soft);border-color:var(--accent);color:var(--accent);box-shadow:0 3px 12px #b52a7022}
 @media(max-width:600px){.shop-category-list{gap:6px}.shop-category-chip{padding:6px 10px;font-size:.8rem}}
+
+/* Warm coffeehouse footer: keep the original shared navigation and content. */
+body:not([data-page="admin"]) footer.store-footer,
+:root[data-theme=light] body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(135deg,#f5e6d2,#ead5ba);color:#493022;border-color:#d6b995;
+}
+body:not([data-page="admin"]) footer.store-footer .store-footer-inner strong{color:#593923}
+body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,
+body:not([data-page="admin"]) footer.store-footer>small{color:#654a36}
+body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#75472c}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(135deg,#38251b,#24170f);color:#fff0dd;border-color:#654631;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner strong{color:#ffe0b7}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer>small{color:#e2c6aa}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#f3c894}
