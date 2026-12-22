@@ -196,3 +196,17 @@ body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#7
 :root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,
 :root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer>small{color:#e2c6aa}
 :root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#f3c894}
+
+/* Account: warm terracotta reading lounge */
+body[data-page="account"] .auth-art{background:linear-gradient(145deg,#b65b42,#713c30);color:#fff3df;position:relative;overflow:hidden}
+body[data-page="account"] .auth-art h2,body[data-page="account"] .auth-art p{color:#fff3df}
+body[data-page="account"] .auth-orbit.orbit-one{font-size:clamp(3rem,7vw,6rem);filter:drop-shadow(0 8px 8px #50251e66)}
+body[data-page="account"] .auth-card,body[data-page="account"] .account-welcome,body[data-page="account"] .account-orders{border-color:#d6a18b}
+body[data-page="account"] .auth-card .auth-tab.active,body[data-page="account"] .auth-submit,body[data-page="account"] .account-logout{background:linear-gradient(120deg,#a74830,#793728);color:#fff5e8}
+body[data-page="account"] .account-avatar{background:#e8b59b;border:2px solid #a95036;border-radius:50%;font-size:3rem}
+:root[data-theme=dark] body[data-page="account"] .auth-art{background:linear-gradient(145deg,#773b2e,#42251f)}
+:root[data-theme=dark] body[data-page="account"] .auth-card,:root[data-theme=dark] body[data-page="account"] .account-welcome,:root[data-theme=dark] body[data-page="account"] .account-orders{border-color:#784737}
+body:not([data-page="admin"]) footer.store-footer,:root[data-theme=light] body:not([data-page="admin"]) footer.store-footer{background:linear-gradient(135deg,#d9a084,#c18568);color:#3f241c;border-color:#ad7054}
+body:not([data-page="admin"]) footer.store-footer .store-footer-inner strong,body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,body:not([data-page="admin"]) footer.store-footer>small,body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#42271e}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{background:linear-gradient(135deg,#633b2d,#3d241c);color:#ffead6;border-color:#80513d}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner strong,:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner p,:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer>small,:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer .store-footer-inner a{color:#ffead6}
