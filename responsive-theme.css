@@ -312,3 +312,18 @@ body[data-page="home"] :is(.add-btn,.product-bottom .btn,.product-bottom .small-
 :root[data-theme=dark] body[data-page="home"] :is(.add-btn,.product-bottom .btn,.product-bottom .small-btn,.banner .btn,.hero .btn){
  color:#fff3e2;border-color:#a66e4d;
 }
+
+/* Restore the original brand and hero CTA; carry the hero's pastel palette to the footer. */
+body:not([data-page="admin"]) .top .brand{color:#7540a0}
+body[data-page="home"] .hero .btn{background:linear-gradient(135deg,#e94a89,#a63485);color:#fff;border:0;box-shadow:0 8px 0 #96316a25,0 12px 24px #b54b7930}
+body[data-page="home"] .hero .btn:hover{box-shadow:0 12px 24px #a83c7740;transform:translateY(-3px)}
+body:not([data-page="admin"]) footer.store-footer{
+ background:radial-gradient(circle at 18% 25%,#fff5ce 0,transparent 35%),linear-gradient(120deg,#f3d9f1,#ffe9d6 55%,#fbd6e7);
+ color:#59364f;border-color:#e9c6dc;
+}
+body:not([data-page="admin"]) footer.store-footer :is(strong,p,small,a){color:#59364f}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer{
+ background:linear-gradient(120deg,#39284e,#542c49 55%,#283d50);color:#f7edf8;border-color:#4c3a57;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) footer.store-footer :is(strong,p,small,a),
+:root[data-theme=dark] body:not([data-page="admin"]) .top .brand{color:#f7edf8}
