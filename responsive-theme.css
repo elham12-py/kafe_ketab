@@ -383,3 +383,7 @@ body[data-page="home"] .banner .btn.light:hover{
 :root[data-theme=dark] body[data-page="home"] .banner .btn.light{background:var(--surface-soft);color:var(--text);border-color:var(--edge)}
 :root[data-theme=dark] body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):hover,
 :root[data-theme=dark] body[data-page="home"] .banner .btn.light:hover{background:linear-gradient(115deg,#a65d45,#b76b50 48%,#98713e);color:#fff3e2;border-color:#b77b55}
+
+/* Original pink free-download button at rest. */
+body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):not(:hover){background:#ffe0ee;color:#a52a67;border-color:#e8cddd}
+:root[data-theme=dark] body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):not(:hover){background:var(--surface-soft);color:var(--accent);border-color:var(--edge)}
