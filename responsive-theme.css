@@ -624,3 +624,43 @@ html[data-theme="dark"] body:not([data-page="admin"])::before {
  background:#322d48!important;
 }
 :root[data-theme="dark"] body[data-page="contact"] .contact-message-form select option{background:#29273e;color:#f8edf7}
+
+/* Midnight palette with a restrained brick-orange accent; dark mode only. */
+:root[data-theme="dark"]{
+ --ember:#e28b62;--ember-deep:#a34e38;
+ --midnight-ember:linear-gradient(125deg,#28283f 0%,#42314e 55%,#794332 100%);
+}
+:root[data-theme="dark"] body:not([data-page="admin"]) :is(.hero,.banner){
+ background:var(--midnight-ember)!important;
+}
+:root[data-theme="dark"] body:not([data-page="admin"]) .top{
+ background:linear-gradient(110deg,#252036,#342940 72%,#57352f);
+}
+:root[data-theme="dark"] body[data-page="account"] #my-downloads{
+ background:var(--midnight-ember)!important;color:#fff0e8!important;border:1px solid #a36956!important;
+}
+:root[data-theme="dark"] body[data-page="account"] .digital-download-item{
+ background:linear-gradient(120deg,#302b46,#49334f 55%,#704334)!important;
+ color:#fff0e8!important;border-color:#956652!important;
+}
+:root[data-theme="dark"] body[data-page="account"] .digital-download-item:hover{
+ background:linear-gradient(120deg,#403451,#613e58 55%,#98543b)!important;
+}
+:root[data-theme="dark"] body[data-page="account"] #my-downloads .muted,
+:root[data-theme="dark"] body[data-page="account"] .digital-download-item small{color:#f2d5c9!important}
+:root[data-theme="dark"] body[data-page="account"] :is(.account-welcome,.account-orders,.auth-card){
+ border-color:#91604f!important;
+}
+:root[data-theme="dark"] body[data-page="account"] .account-welcome,
+:root[data-theme="dark"] body[data-page="account"] .auth-art{
+ background:var(--midnight-ember)!important;
+}
+:root[data-theme="dark"] body[data-page="contact"] :is(.contact-info,.contact-form-card){
+ background:var(--midnight-ember)!important;
+}
+:root[data-theme="dark"] body[data-page="account"] .digital-download-item .btn{
+ background:linear-gradient(115deg,#51406d,#784b58 55%,#a65a3c)!important;color:#fff4ed!important;
+}
+:root[data-theme="dark"] body[data-page="account"] .digital-download-item .btn:hover{
+ background:linear-gradient(115deg,#694a82,#995c54 55%,#bd6848)!important;
+}
