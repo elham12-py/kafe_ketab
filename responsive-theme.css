@@ -174,3 +174,8 @@ body:not([data-page="admin"]) .qty-control button{background:var(--surface-soft)
  body:not([data-page="admin"]) .drawer-foot p{font-size:.65rem}
 }
 @media(max-width:360px){body:not([data-page="admin"]) .mobile-menu-toggle span:last-child{display:none}}
+
+.shop-category-list{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0 24px}
+.shop-category-chip{font:inherit;font-size:.88rem;border:1px solid var(--edge);border-radius:24px;padding:7px 14px;background:var(--surface);color:var(--text);cursor:pointer;transition:background .2s,box-shadow .2s}
+.shop-category-chip:hover,.shop-category-chip[aria-pressed="true"]{background:var(--surface-soft);border-color:var(--accent);color:var(--accent);box-shadow:0 3px 12px #b52a7022}
+@media(max-width:600px){.shop-category-list{gap:6px}.shop-category-chip{padding:6px 10px;font-size:.8rem}}
