@@ -519,3 +519,17 @@ header .brand{display:inline-flex;align-items:center;gap:8px;white-space:nowrap}
 @media(max-width:760px){
  :root[data-theme="dark"] body:not([data-page="admin"]){background-attachment:scroll;background-position:center top;}
 }
+
+/* Dark-mode night scene: viewport layer, independent of page height. */
+html[data-theme="dark"]:has(body:not([data-page="admin"])) {
+ background:#172c46 !important;
+}
+html[data-theme="dark"] body:not([data-page="admin"]) {
+ background:transparent !important; position:relative; isolation:isolate; min-height:100vh;
+}
+html[data-theme="dark"] body:not([data-page="admin"])::before {
+ content:""; position:fixed; inset:0; z-index:-1; pointer-events:none;
+ background-color:#172c46;
+ background-image:linear-gradient(rgba(12,20,39,.12),rgba(12,20,39,.12)),url("./wallpaper-0185-1.webp");
+ background-size:cover; background-position:center center; background-repeat:no-repeat;
+}
