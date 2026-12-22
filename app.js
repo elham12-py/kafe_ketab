@@ -38,6 +38,16 @@ function syncCategoryFilter(){
  select.replaceChildren(new Option('همه دسته‌بندی‌ها',''));
  categories.forEach(c=>select.add(new Option(c.name,String(c.id))));
  select.value=categories.some(c=>String(c.id)===previous)?previous:'';
+ const host=$('#shop-category-list');if(!host)return;
+ host.replaceChildren();
+ const choices=[{id:'',name:'همه دسته‌بندی‌ها'},...categories];
+ choices.forEach(c=>{
+  const button=document.createElement('button');button.type='button';button.className='shop-category-chip';button.textContent=c.name;
+  button.setAttribute('aria-pressed',String(select.value===String(c.id)));
+  button.onclick=()=>{select.value=String(c.id);select.dispatchEvent(new Event('change'))};
+  host.append(button);
+ });
+ select.addEventListener('change',()=>Array.from(host.children).forEach((button,i)=>button.setAttribute('aria-pressed',String(select.value===String(choices[i].id)))));
 }
 function renderProducts(page){const host=page==='home'?$('#featured-products'):$('#product-grid');if(!host)return;let list=products;if(page==='home')list=list.slice(0,4);host.innerHTML=list.length?list.map(productCard).join(''):'<div class="empty">فعلاً محصولی ثبت نشده است.</div>';$('#category-filter')?.addEventListener('change',filterProducts);$('#search')?.addEventListener('input',filterProducts);host.addEventListener('click',addClick)}
 function filterProducts(){const q=($('#search')?.value||'').toLowerCase(),cat=$('#category-filter')?.value||'';const list=products.filter(p=>(!cat||String(p.category_id)===cat)&&(!q||(p.title+' '+(p.author||'')+' '+(p.description||'')).toLowerCase().includes(q)));$('#product-grid').innerHTML=list.map(productCard).join('')||'<div class="empty">محصولی پیدا نشد.</div>'}
