@@ -369,3 +369,17 @@ body:not([data-page="admin"]) footer{
  color:#f7edf8!important;border-color:#4c3a57!important;
 }
 :root[data-theme=dark] body:not([data-page="admin"]) footer :is(strong,p,small,a){color:#f7edf8!important}
+
+/* Restore resting buttons; warm gradient is a hover effect only. */
+body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled),
+body[data-page="home"] .banner .btn.light{
+ background:#fff;color:#87377e;border:1px solid #e8cddd;box-shadow:0 4px 12px #87377e18;
+}
+body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):hover,
+body[data-page="home"] .banner .btn.light:hover{
+ background:linear-gradient(115deg,#f6a875 0%,#ed8069 48%,#f6c55b 100%);color:#452719;border-color:#d88e66;box-shadow:0 6px 16px #874a3040;
+}
+:root[data-theme=dark] body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled),
+:root[data-theme=dark] body[data-page="home"] .banner .btn.light{background:var(--surface-soft);color:var(--text);border-color:var(--edge)}
+:root[data-theme=dark] body:not([data-page="admin"]) .product-card:has(.price strong) .add-btn:not(:disabled):hover,
+:root[data-theme=dark] body[data-page="home"] .banner .btn.light:hover{background:linear-gradient(115deg,#a65d45,#b76b50 48%,#98713e);color:#fff3e2;border-color:#b77b55}
