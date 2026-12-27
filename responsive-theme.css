@@ -695,3 +695,33 @@ body:not([data-page="admin"]) .product-cover img{
   object-fit:contain !important;
   background:transparent;
 }
+
+
+/* Product covers: fill the inner frame and lift the artwork slightly. */
+body:not([data-page="admin"]) .product-cover{
+  overflow:hidden !important;
+  display:block;
+}
+body:not([data-page="admin"]) .product-cover img{
+  display:block;
+  width:100%;
+  height:100%;
+  max-width:none;
+  max-height:none;
+  object-fit:cover !important;
+  object-position:center 36%;
+  transform:translateY(-3px);
+  border-radius:12px;
+  transition:transform .28s ease,filter .28s ease;
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+  body:not([data-page="admin"]) .product-cover:hover img{
+    transform:translateY(-8px) scale(1.035);
+    filter:saturate(1.04);
+  }
+}
+/* Keep small cart thumbnails fully visible. */
+.drawer-thumb img{
+  object-fit:contain !important;
+  transform:none !important;
+}
